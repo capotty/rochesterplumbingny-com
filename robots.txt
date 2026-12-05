@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rochesterplumbingny.com/sitemap.xml
